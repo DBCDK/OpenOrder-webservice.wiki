@@ -8,7 +8,7 @@ In the php.ini file:
 
 Copy openorder.ini_INSTALL to openorder.ini and edit it to reflect your setup
 
-Copy openorder.wsdl_INSTALL to openorder.wsdl and modify 
+Copy openorder.wsdl_INSTALL to openorder.wsdl and modify
 the location of the service (at the end of the file)
 
 Create a symbolic link from index.php to server.php or modify your webserver to default to server.php
